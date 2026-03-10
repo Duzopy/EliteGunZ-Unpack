@@ -1,0 +1,6 @@
+<AddParts name="parts17" filename="man-parts18.elu"> </AddParts>
+
+
+
+<ITEM id="12233" name="Sir Protector Rosa" mesh_name="eq_legs_06" totalpoint="0" type="equip" res_sex="m" res_level="0" slot="legs" weight="15" bt_price="0" hp="5" ap="28" maxwt="0" sf="0" fr="0" cr="0" pr="0" lr="0" color="#FFFFFFFF" desc="The perfect gear for all out battle." iscashitem="true" />
+ 

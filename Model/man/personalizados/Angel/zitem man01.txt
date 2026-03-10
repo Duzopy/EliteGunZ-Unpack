@@ -1,0 +1,4 @@
+<ITEM id="99584695" name="Gm Jacket Angel" mesh_name="eq_chest_an" totalpoint="0" type="equip" res_sex="m" res_level="0" slot="chest" weight="0" bt_price="0" hp="500" ap="500" maxwt="100" sf="0" fr="0" cr="0" pr="0" lr="0" color="#FFFFFFFF" desc="^2Coat GM Para ^1iKingAngelus." iscashitem="true" />
+
+<AddParts name="parts61" filename="personalizados/Angel/man-parts_gm.elu"> </AddParts>
+	

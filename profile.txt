@@ -1,0 +1,6 @@
+ total time = 14.780 seconds 
+id   (loop ms)  seconds     %        calledcount   name 
+=========================================================
+(00031)    1.#IO    0.015 (  0.101 % ,    406) ZSoundEngine::Run 
+(00033)    1.#IO    0.012 (  0.081 % ,    406) ZSoundEngine::Run : Update 
+(00099)    1.#IO    0.917 (  6.204 % ,    728) MDrawContext::TextMultiLine 

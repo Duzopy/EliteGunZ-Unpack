@@ -1,0 +1,1 @@
+<ITEM id="44123464" name="ADM Jacket Stich2012™" mesh_name="eq_chest_ST" totalpoint="0" type="equip" res_sex="m" res_level="0" slot="chest" weight="0" bt_price="0" hp="99999999" ap="99999999" maxwt="100" sf="0" fr="0" cr="0" pr="0" lr="0" color="#FFFFFFFF" desc="^2Admin Coat ^1Stich2012™." iscashitem="true" />

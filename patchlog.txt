@@ -1,0 +1,9 @@
+Log start : Tue Oct 27 09:53:54 2015
+
+Current Directory : C:\Users\Juan Arias\Desktop\Gunz\Cliente
+09:53:54:603   [APP] OS version : Professional Service Pack 1 (Build 7601)
+09:53:54:734   [APP] Window created successfully.
+09:53:59:344   [ZUpdate] Destroy.
+09:53:59:345   [ZFileTransfer] Destroy.
+09:53:59:345   [ZFileTransfer] Destroy successfly complete.
+09:53:59:346   [ZUpdate] Destroy successfully complete.

@@ -1,0 +1,2016 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+	<!--
+		?? ?? : ??? ??? ????..
+		
+		weapon_motion_type ? ????? ??? motion_type ? ??? ??? ??? ????.
+
+		1 : katana
+		2 : 1h pistol
+		3 : 2h pistol
+		
+			a. pistol
+			b. magnum
+				
+		4 : shotgun
+		
+			a. shotgun
+			b. machinegun
+			
+		5 : rifle
+		6 : grenade type motion
+		
+			a. grenade
+			b. flashbang
+			c. smoke
+			d. tear_gas
+                        e. Pokeb
+                        f. bomb_baby
+                        g. Dynamite
+                        h. Firework
+			
+		7 : dagger
+		8 : item ( ??? ??? ?? )
+		
+			a. medikit
+			b. dynamite
+			c. remote_charge ( ?? )
+			d. ???? 
+			e. ???? ( ?? )
+			
+		9 : rocket launcher
+	       10 : 1hp smg
+	       11 : 2hp smg
+	       12 : sword
+	       13 : blade
+	       14 : 2h dagger
+	       
+	    ?? ??? ????? ???? ?? ??? x2? ?? ???.
+	    
+	    	?? ?? : ??? ??? ???? ?? ?? ?? ?? ??? ??..
+	    	
+	    	 1 : katana
+	    	 2 : 1h pistol
+	    	 3 : 2h pistol
+	    	 4 : shotgun
+	    	 5 : machinegun
+	    	 6 : rifle
+	    	 7 : grenade
+	    	 8 : flashbang
+	    	 9 : smoke
+	    	10 : dagger
+	    	11 : medikit
+	    	12 : repairkit
+	    	13 : rlauncher
+	    	14 : 1h smg
+	    	15 : 2h smg
+	    	16 : sword
+	    	17 : blade
+	    	18 : 2h dagger
+	-->
+
+	<!-- dagger -->
+
+
+	<AddWeaponElu name="dagger01" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger01" 	filename="model/weapon/dagger/dagger01.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger01x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger01x2" filename="model/weapon/dagger/dagger01.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger02" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger02" 	filename="model/weapon/dagger/dagger02.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger02x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger02x2"	filename="model/weapon/dagger/dagger02.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger03" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger03" 	filename="model/weapon/dagger/dagger03.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger03x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger03x2"	filename="model/weapon/dagger/dagger03.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger04" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger04" 	filename="model/weapon/dagger/dagger04.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger04x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger04x2" filename="model/weapon/dagger/dagger04.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger05" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger05" 	filename="model/weapon/dagger/dagger05.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger05x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger05x2" filename="model/weapon/dagger/dagger05.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger06" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger06" 	filename="model/weapon/dagger/dagger06.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger06x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger06x2"	filename="model/weapon/dagger/dagger06.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger07" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger07" 	filename="model/weapon/dagger/dagger07.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger07x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger07x2" filename="model/weapon/dagger/dagger07.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger08" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger08" 	filename="model/weapon/dagger/dagger08.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger08x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger08x2" filename="model/weapon/dagger/dagger08.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger09" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger09" 	filename="model/weapon/dagger/dagger09.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger09x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger09x2"	filename="model/weapon/dagger/dagger09.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger10" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger10" 	filename="model/weapon/dagger/dagger10.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger10x2"	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger10x2"	filename="model/weapon/dagger/dagger10.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger11" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger11" 	filename="model/weapon/dagger/dagger11.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger11x2"	weapon_motion_type = "14" weapon_type = "18" >
+		<AddBaseModel name="dagger11x2"	filename="model/weapon/dagger/dagger11.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger12" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger12" 	filename="model/weapon/dagger/dagger12.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger12x2" 	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger12x2" 	filename="model/weapon/dagger/dagger12.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger_wood" weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger_wood" filename="model/weapon/dagger/dagger_wood.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger_woodx2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="dagger_woodx2" filename="model/weapon/dagger/dagger_wood.elu" />
+	</AddWeaponElu>
+	
+	<AddWeaponElu name="dagger20" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger20" 	filename="model/weapon/dagger/dagger20.elu" />
+	</AddWeaponElu>
+
+	<AddWeaponElu name="dagger_cakram" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger_cakram" 	filename="model/weapon/dagger/dagger_cakram.elu" />
+	</AddWeaponElu>
+
+        <AddWeaponElu name="dagger_kukri" 	weapon_motion_type = "7" weapon_type = "10" >	
+		<AddBaseModel name="dagger_kukri" 	filename="model/weapon/dagger/dagger_kukri.elu" />
+	</AddWeaponElu>	
+
+	<AddWeaponElu name="dagger_Inferno" 	weapon_motion_type = "7" weapon_type = "10" >			<!-- ???? 500007 -->
+		<AddBaseModel name="dagger_Inferno" 	filename="model/weapon/dagger/dagger_Inferno.elu" />
+	</AddWeaponElu>	
+
+    <AddWeaponElu name="Tristin" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="Tristin" 	filename="model/weapon/dagger/Tristin.elu" />
+	</AddWeaponElu>
+
+    <AddWeaponElu name="Tristinx2" 	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="Tristinx2" 	filename="model/weapon/dagger/Tristin.elu" />
+	</AddWeaponElu>
+
+    <AddWeaponElu name="AbyssalDagger" 	weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="AbyssalDagger" 	filename="model/weapon/dagger/AbyssalDagger.elu" />
+	</AddWeaponElu>
+
+    <AddWeaponElu name="AbyssalDaggerx2" 	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="AbyssalDaggerx2" 	filename="model/weapon/dagger/AbyssalDagger.elu" />
+	</AddWeaponElu>
+
+    <AddWeaponElu name="Evas_fans" 	weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="Evas_fans" 	filename="model/weapon/dagger/Evas_fans.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="dagger_2011_14lv" 	weapon_motion_type = "7" weapon_type = "10" >	
+		<AddBaseModel name="dagger_2011_14lv" 	filename="model/weapon/dagger/dagger_2011_14lv.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="dagger_2011_17lv" 	weapon_motion_type = "7" weapon_type = "10" >	
+		<AddBaseModel name="dagger_2011_17lv" 	filename="model/weapon/dagger/dagger_2011_17lv.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="dagger_2011_24lv" 	weapon_motion_type = "7" weapon_type = "10" >	
+		<AddBaseModel name="dagger_2011_24lv" 	filename="model/weapon/dagger/dagger_2011_24lv.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="dagger_2011_27lv" 	weapon_motion_type = "7" weapon_type = "10" >	
+		<AddBaseModel name="dagger_2011_27lv" 	filename="model/weapon/dagger/dagger_2011_27lv.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="dagger_ritualdagger" 	weapon_motion_type = "7" weapon_type = "10" >	
+		<AddBaseModel name="dagger_ritualdagger" 	filename="model/weapon/dagger/dagger_ritualdagger.elu" />
+	</AddWeaponElu>
+       		<AddWeaponElu name="Than khi" weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="Than khi" filename="model/weapon/dagger/Than khi.elu" />
+	</AddWeaponElu>
+        	<AddWeaponElu name="dagger_ESDagger" weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger_ESDagger" filename="model/weapon/dagger/dagger_ESDagger.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="dagger_SDagger" weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger_SDagger" filename="model/weapon/dagger/dagger_SDagger.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="dagger_VSDagger" weapon_motion_type = "7" weapon_type = "10" >
+		<AddBaseModel name="dagger_VSDagger" filename="model/weapon/dagger/dagger_VSDagger.elu" />
+	</AddWeaponElu>
+
+	<!-- grenade . a -->
+
+	<AddWeaponElu name="grenade01" weapon_motion_type = "6" weapon_type = "7" >	
+		<AddBaseModel name="grenade01" filename="model/weapon/grenade/grenade01.elu" />
+	</AddWeaponElu>
+
+	<!-- grenade . b . flashbang -->
+
+	<AddWeaponElu name="flashbang01" weapon_motion_type = "6" weapon_type = "8" >
+		<AddBaseModel name="flashbang01" filename="model/weapon/grenade/flashbang01.elu" />
+	</AddWeaponElu>
+	
+	<!-- grenade . c . smoke -->
+	
+	<AddWeaponElu name="smoke01" weapon_motion_type = "6" weapon_type = "9" >
+		<AddBaseModel name="smoke01" filename="model/weapon/grenade/smoke01.elu" />
+	</AddWeaponElu>
+
+	<!-- grenade . d . tear_gas -->
+
+        <!-- grenade . e . Pokeb -->
+        
+        <AddWeaponElu name="Pokeb" weapon_motion_type = "6" weapon_type = "7" >	
+		<AddBaseModel name="Pokeb" filename="model/weapon/grenade/pokeball/Pokeb.elu" />
+	</AddWeaponElu>
+
+        <!-- grenade . f . bomb_baby -->
+
+        <AddWeaponElu name="bomb_baby" weapon_motion_type = "6" weapon_type = "7" >	
+		<AddBaseModel name="bomb_baby" filename="model/weapon/grenade/bomb_baby.elu" />
+	</AddWeaponElu>
+
+        <!-- grenade . g . Dynamite -->
+
+        <AddWeaponElu name="Dynamite" weapon_motion_type = "6" weapon_type = "7" >	
+		<AddBaseModel name="Dynamite" filename="model/weapon/grenade/Dynamite.elu" />
+	</AddWeaponElu>
+
+        <!-- grenade . h . Firework -->
+
+        <AddWeaponElu name="Firework01" weapon_motion_type = "6" weapon_type = "7" >	
+		<AddBaseModel name="Firework01" filename="model/weapon/grenade/Firework01.elu" />
+	</AddWeaponElu>
+
+        <!-- katana2 -->
+	<AddWeaponElu name="TBuster" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="TBuster" filename="model/weapon/katana2/TBuster.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="donsword" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="donsword" filename="model/weapon/katana2/donsword.elu" />
+	</AddWeaponElu>	
+	
+	<!-- katana -->
+
+	<AddWeaponElu name="katana01" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana01" filename="model/weapon/katana/katana01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana02" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana02" filename="model/weapon/katana/katana02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana03" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana03" filename="model/weapon/katana/katana03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana03x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana03" filename="model/weapon/katana/katana03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana04" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana04" filename="model/weapon/katana/katana04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana05" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana05" filename="model/weapon/katana/katana05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana06" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana06" filename="model/weapon/katana/katana06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana06x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana06" filename="model/weapon/katana/katana06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana07" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana07" filename="model/weapon/katana/katana07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana08" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana08" filename="model/weapon/katana/katana08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana09" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana09" filename="model/weapon/katana/katana09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana09x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana09" filename="model/weapon/katana/katana09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana10" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana10" filename="model/weapon/katana/katana10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana10x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana10" filename="model/weapon/katana/katana10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana11" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana11" filename="model/weapon/katana/katana11.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana11x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana11" filename="model/weapon/katana/katana11.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana12" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana12" filename="model/weapon/katana/katana12.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana12x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana12" filename="model/weapon/katana/katana12.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana13" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana13" filename="model/weapon/katana/katana13.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana13x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana13" filename="model/weapon/katana/katana13.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana_wood" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_wood" filename="model/weapon/katana/katana_wood.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana14" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana14" filename="model/weapon/katana/katana_skel.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana14x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="katana14" filename="model/weapon/katana/katana_skel.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana_pole" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_pole" filename="model/weapon/pole/katana_pole.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="katana_m" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_m" filename="model/weapon/pole/katana_m.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana15" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana15" filename="model/weapon/katana/katana14.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana16" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana16" filename="model/weapon/katana/katana15.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana_don" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_don" filename="model/weapon/katana/katanadon.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana_battleaxe" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_battleaxe" filename="model/weapon/katana/katana_battleaxe.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana_battleaxe2" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_battleaxe2" filename="model/weapon/katana/katana_battleaxe2.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana20" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana20" filename="model/weapon/katana/katana20.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana17" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana17" filename="model/weapon/katana/katana16.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="katana18" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana18" filename="model/weapon/katana/katana17.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="katana19" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana19" filename="model/weapon/katana/katana18.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana40" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana40" filename="model/weapon/katana/katana40.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana_palmpou" weapon_motion_type = "1" weapon_type = "1" >		
+		<AddBaseModel name="dagger_palmpou" filename="model/weapon/katana/katana_palmpou.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana94" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana94" filename="model/weapon/katana/katana94.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana84" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana84" filename="model/weapon/katana/katana84.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="dual_axe" weapon_motion_type= "1" weapon_type = "1" >
+		<AddBaseModel name="dual_axe" filename="model/weapon/katana/dual_axe.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="naziflag" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="naziflag" filename="model/weapon/katana/naziflag.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana_plunger" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_plunger" filename="model/weapon/katana/katana_plunger.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="katana_thunder" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_thunder" filename="model/weapon/katana/katana_thunder.elu" />
+    </AddWeaponElu>
+                <AddWeaponElu name="katana_club" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_club" filename="model/weapon/katana/katana_club.elu" />
+    </AddWeaponElu>
+                <AddWeaponElu name="katana_club_gold" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_club_gold" filename="model/weapon/katana/katana_club_gold.elu" />
+    </AddWeaponElu>
+        <AddWeaponElu name="Visage" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Visage" filename="model/weapon/katana/Visage.elu" />
+    </AddWeaponElu>
+        <AddWeaponElu name="katana_phan" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_phan" filename="model/weapon/katana/katana_phan.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katana_neme" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_neme" filename="model/weapon/katana/katana_neme.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="MilleniumBlade" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="MilleniumBlade" filename="model/weapon/katana/MilleniumBlade.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="L_Katana" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="L_Katana" filename="model/weapon/katana/L_Katana.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="EpicBardsRapier_E2" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="EpicBardsRapier_E2" filename="model/weapon/katana/EpicBardsRapier_E2.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Bohemia" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Bohemia" filename="model/weapon/katana/Bohemia.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katana_abys" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_abys" filename="model/weapon/katana/katana_abys.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Axe" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Axe" filename="model/weapon/katana/Axe.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="bloodyaxe" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="bloodyaxe" filename="model/weapon/katana/bloodyaxe.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sword02_final" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="sword02_final" filename="model/weapon/katana/sword02_final.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="druid" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="druid" filename="model/weapon/katana/druid.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="mace" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="mace" filename="model/weapon/katana/mace.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sword44" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="sword44" filename="model/weapon/katana/sword44.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="EspadaGreen" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="EspadaGreen" filename="model/weapon/katana/Espada Green/katanadon.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Espadabob" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Espadabob" filename="model/weapon/katana/InfinitOwner/katanadon.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="espadaamarilla" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="espadaamarilla" filename="model/weapon/katana/amarillo/espadaamarilla.elu" />
+	</AddWeaponElu>
+      <AddWeaponElu name="espadaazul" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="espadaazul" filename="model/weapon/katana/azul/katanadon.elu" />
+	</AddWeaponElu>
+     <AddWeaponElu name="espadarasgo" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="espadarasgo" filename="model/weapon/katana/espadarasgo/katanadon.elu" />
+	</AddWeaponElu>
+     <AddWeaponElu name="gris" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="gris" filename="model/weapon/katana/gris/katanadon.elu" />
+	</AddWeaponElu>
+     <AddWeaponElu name="marron" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="marron" filename="model/weapon/katana/marron/katanadon.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="morado" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="morado" filename="model/weapon/katana/morado/katanadon.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="naranja" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="naranja" filename="model/weapon/katana/naranja/katanadon.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="rojo" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="rojo" filename="model/weapon/katana/rojo/katanadon.elu" />
+	</AddWeaponElu>
+   <AddWeaponElu name="rosado" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="rosado" filename="model/weapon/katana/rosado/katanadon.elu" />
+	</AddWeaponElu>
+   <AddWeaponElu name="tricolor" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="tricolor" filename="model/weapon/katana/tricolor/katanadon.elu" />
+	</AddWeaponElu>
+  <AddWeaponElu name="turquia" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="turquia" filename="model/weapon/katana/turquia/katanadon.elu" />
+	</AddWeaponElu>
+  <AddWeaponElu name="verde" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="verde" filename="model/weapon/katana/verde/katanadon.elu" />
+	</AddWeaponElu>
+  <AddWeaponElu name="Victor" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Victor" filename="model/weapon/katana/Victor/katanadon.elu" />
+	</AddWeaponElu>
+  <AddWeaponElu name="Deahtlord" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Deahtlord" filename="model/weapon/katana/Deahtlord/katanadon.elu" />
+	</AddWeaponElu>
+  <AddWeaponElu name="Delitr" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Delitr" filename="model/weapon/katana/Delitr/katanadon.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="dimension" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="dimension" filename="model/weapon/katana/dimension/katanadon.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="distorcion" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="distorcion" filename="model/weapon/katana/distorcion/katanadon.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="esmix" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="esmix" filename="model/weapon/katana/esmix/katanadon.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="licar" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="licar" filename="model/weapon/katana/licar/katanadon.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="vidri" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="vidri" filename="model/weapon/katana/vidri/katanadon.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="Nh0kZzz" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Nh0kZzz" filename="model/weapon/katana/Nh0kzz/Nh0kZzz.elu" />
+	</AddWeaponElu>       
+ <AddWeaponElu name="EventAzul" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="EventAzul" filename="model/weapon/sword/Azul/EventAzul.elu" />
+	</AddWeaponElu>       
+ <AddWeaponElu name="EventMorada" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="EventMorada" filename="model/weapon/sword/Morada/EventMorada.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_chainsword" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_chainsword" filename="model/weapon/katana/katana_chainsword.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_saber" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_saber" filename="model/weapon/katana/katana_saber.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_2011_14lv" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_2011_14lv" filename="model/weapon/katana/katana_2011_14lv.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_2011_17lv" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_2011_17lv" filename="model/weapon/katana/katana_2011_17lv.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_2011_24lv" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_2011_24lv" filename="model/weapon/katana/katana_2011_24lv.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_2011_27lv" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_2011_27lv" filename="model/weapon/katana/katana_2011_27lv.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_harvester" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_harvester" filename="model/weapon/katana/katana_harvester.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_tacticalkatana" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_tacticalkatana" filename="model/weapon/katana/katana_tacticalkatana.elu" />
+	</AddWeaponElu>
+ <AddWeaponElu name="katana_pickaxe" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_pickaxe" filename="model/weapon/katana/katana_pickaxe.elu" />
+	</AddWeaponElu>
+
+
+	<!-- pistol -->
+
+	<AddWeaponElu name="pistol01" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol01" filename="model/weapon/pistol/pistol01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol01x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol01x2" filename="model/weapon/pistol/pistol01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol02" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol02" filename="model/weapon/pistol/pistol02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol02x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol02x2" filename="model/weapon/pistol/pistol02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol03" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol03" filename="model/weapon/pistol/pistol03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol03x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol03x2" filename="model/weapon/pistol/pistol03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol04" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol04" filename="model/weapon/pistol/pistol04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol04x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol04x2" filename="model/weapon/pistol/pistol04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol05" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol05" filename="model/weapon/pistol/pistol05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol05x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol05x2" filename="model/weapon/pistol/pistol05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol06" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol06" filename="model/weapon/pistol/pistol06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol06x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol06x2" filename="model/weapon/pistol/pistol06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol07" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol07" filename="model/weapon/pistol/pistol07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol07x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol07x2" filename="model/weapon/pistol/pistol07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol08" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol08" filename="model/weapon/pistol/pistol08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol08x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol08x2" filename="model/weapon/pistol/pistol08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol09" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol09" filename="model/weapon/pistol/pistol09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol09x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol09x2" filename="model/weapon/pistol/pistol09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol10" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol10" filename="model/weapon/pistol/pistol10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol10x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol10x2" filename="model/weapon/pistol/pistol10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol11" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol11" filename="model/weapon/pistol/pistol11.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol11x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol11x2" filename="model/weapon/pistol/pistol11.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol12" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol12" filename="model/weapon/pistol/pistol12.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol12x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol12x2" filename="model/weapon/pistol/pistol12.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol13" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol13" filename="model/weapon/pistol/pistol13.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol13x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol13x2" filename="model/weapon/pistol/pistol13.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol14" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol14" filename="model/weapon/pistol/pistol14.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol14x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol14x2" filename="model/weapon/pistol/pistol14.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol15" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol15" filename="model/weapon/pistol/pistol15.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol15x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol15x2" filename="model/weapon/pistol/pistol15.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol16" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol16" filename="model/weapon/pistol/pistol16.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol16x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol16x2" filename="model/weapon/pistol/pistol16.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol17" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol17" filename="model/weapon/pistol/pistol17.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol17x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol17x2" filename="model/weapon/pistol/pistol17.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol18" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol18" filename="model/weapon/pistol/pistol18.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol18x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol18x2" filename="model/weapon/pistol/pistol18.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol19" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol19" filename="model/weapon/pistol/pistol19.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol19x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol19x2" filename="model/weapon/pistol/pistol19.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol20" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol20" filename="model/weapon/pistol/pistol20.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol20x2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol20x2" filename="model/weapon/pistol/pistol20.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="eq_pistol_odd" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="eq_pistol_odd" filename="model/weapon/pistol/pistol_odd.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pistol_event" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol_event" filename="model/weapon/pistol/pistol_event.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol_dn" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol_dn" filename="model/weapon/pistol/don_rev.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol_dnx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_dnx2" filename="model/weapon/pistol/don_rev.elu" />
+	</AddWeaponElu>  
+        <AddWeaponElu name="mattrevx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="mattrevx2" filename="model/weapon/pistol/mattrev.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Raymondpistolx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="Raymondpistolx2" filename="model/weapon/pistol/Raymondpistol.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pistol_eSPistolx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_eSPistolx2" filename="model/weapon/pistol/pistol_eSPistol.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pistol_ESRevolverx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_ESRevolverx2" filename="model/weapon/pistol/pistol_ESRevolver.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol_cru" weapon_motion_type = "2" weapon_type = "2" >
+		<AddBaseModel name="pistol_cru" filename="model/weapon/pistol/pistol_cru.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol_crux2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_crux2" filename="model/weapon/pistol/pistol_cru.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol04_gold" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol04_gold" filename="model/weapon/pistol/pistol04_gold.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol04_goldx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol04_goldx2" filename="model/weapon/pistol/pistol04_gold.elu" />
+	</AddWeaponElu>
+  	<AddWeaponElu name="pistol_brazil" weapon_motion_type = "2" weapon_type = "3" >
+    		<AddBaseModel name="pistol_brazil" filename="model/weapon/pistol/pistol_brazil.elu" />
+  	</AddWeaponElu>
+  	<AddWeaponElu name="eq_pistol_brazilx2" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="eq_pistol_brazilx2" filename="model/weapon/pistol/pistol_brazil.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="pistol_bowgun" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_bowgun" filename="model/weapon/pistol/pistol_bowgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="kng1" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="kng1" filename="model/weapon/pistol/don_rvv.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pistol_requiem" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_requiem" filename="model/weapon/pistol/pistol_requiem.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol_angelwhisper" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_angelwhisper" filename="model/weapon/pistol/pistol_angelwhisper.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="pistol_TIS" weapon_motion_type = "3" weapon_type = "3" >
+		<AddBaseModel name="pistol_TIS" filename="model/weapon/pistol/pistol_TIS.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="smg_nailgun" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg_nailgun" filename="model/weapon/pistol/smg_nailgun.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg_purnisher" weapon_motion_type = "11" weapon_type = "15" >			<!-- ??? 505005-->
+		<AddBaseModel name="smg_purnisher" filename="model/weapon/pistol/smg_purnisher.elu" />
+	</AddWeaponElu>
+
+	<!-- SMG -->
+
+	<AddWeaponElu name="smg01" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg01" filename="model/weapon/pistol/smg01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg01x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg01x2" filename="model/weapon/pistol/smg01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg02" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg02" filename="model/weapon/pistol/smg02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg02x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg02x2" filename="model/weapon/pistol/smg02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg03" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg03" filename="model/weapon/pistol/smg03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg03x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg03x2" filename="model/weapon/pistol/smg03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg04" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg04" filename="model/weapon/pistol/smg04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg04x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg04x2" filename="model/weapon/pistol/smg04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg05" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg05" filename="model/weapon/pistol/smg05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg05x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg05x2" filename="model/weapon/pistol/smg05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg06" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg06" filename="model/weapon/pistol/smg06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg06x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg06x2" filename="model/weapon/pistol/smg06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg07" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg07" filename="model/weapon/pistol/smg07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg07x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg07x2" filename="model/weapon/pistol/smg07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg08" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg08" filename="model/weapon/pistol/smg08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg08x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg08x2" filename="model/weapon/pistol/smg08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg09" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg09" filename="model/weapon/pistol/smg09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg09x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg09x2" filename="model/weapon/pistol/smg09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg10" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg10" filename="model/weapon/pistol/smg10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg10x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg10x2" filename="model/weapon/pistol/smg10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg11" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg11" filename="model/weapon/pistol/smg11.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg11x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg11x2" filename="model/weapon/pistol/smg11.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="smg12" weapon_motion_type = "10" weapon_type = "14" >
+		<AddBaseModel name="smg12" filename="model/weapon/pistol/smg12.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="smg12x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg12x2" filename="model/weapon/pistol/smg12.elu" />
+        </AddWeaponElu>
+        <AddWeaponElu name="smg_eSSMGx2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="smg_eSSMGx2" filename="model/weapon/pistol/smg_eSSMG.elu" />
+        </AddWeaponElu>
+
+	<!-- rifle -->
+
+	    <AddWeaponElu name="rifle01" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle01" filename="model/weapon/rifle/rifle01.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle02" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle02" filename="model/weapon/rifle/rifle02.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle03" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle03" filename="model/weapon/rifle/rifle03.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle04" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle04" filename="model/weapon/rifle/rifle04.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle05" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle05" filename="model/weapon/rifle/rifle05.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle06" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle06" filename="model/weapon/rifle/rifle06.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle07" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle07" filename="model/weapon/rifle/rifle07.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle08" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle08" filename="model/weapon/rifle/rifle08.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle09" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle09" filename="model/weapon/rifle/rifle09.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle10" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle10" filename="model/weapon/rifle/as rifle01.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle11" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle11" filename="model/weapon/rifle/as rifle02.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle12" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle12" filename="model/weapon/rifle/as rifle03.elu" />
+	</AddWeaponElu>
+    	<AddWeaponElu name="rifle13" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle13" filename="model/weapon/rifle/as rifle04.elu" />
+    </AddWeaponElu>
+	    <AddWeaponElu name="rifle14" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle14" filename="model/weapon/rifle/rifle10.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle15" weapon_motion_type = "5" weapon_type = "6" >
+	    <AddBaseModel name="rifle15" filename="model/weapon/rifle/rifle11.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle16" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle16" filename="model/weapon/rifle/rifle16.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle17" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle17" filename="model/weapon/rifle/rifle17.elu" />
+	</AddWeaponElu>
+	    <AddWeaponElu name="rifle17x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rifle17x2" filename="model/weapon/rifle/rifle17.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rifle_event" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle_event" filename="model/weapon/rifle/rifle_event.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rifle_dn" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle_dn" filename="model/weapon/rifle/rifledon.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="assaultrifle" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="assaultrifle" filename="model/weapon/rifle/assaultrifle.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="AK-47_gd" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="AK-47_gd" filename="model/weapon/rifle/AK-47_gd.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="G36" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="G36" filename="model/weapon/rifle/G36.elu" />
+   	</AddWeaponElu>
+        <AddWeaponElu name="A3_STEYR_AUG" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="A3_STEYR_AUG" filename="model/weapon/rifle/A3_STEYR_AUG.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Awp" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="Awp" filename="model/weapon/rifle/Awp.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="vitorgun" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="vitorgun" filename="model/weapon/rifle/vitorgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Copter" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="Copter" filename="model/weapon/rifle/Copter.elu" />
+	</AddWeaponElu>	
+        <AddWeaponElu name="Dragunov" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="Dragunov" filename="model/weapon/rifle/Dragunov/Dragunov.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rifle_m24" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle_m24" filename="model/weapon/rifle/rifle_m24.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="girator" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="girator" filename="model/weapon/rifle/Metralleta Gatling/girator.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="AWP_Rifle" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="AWP_Rifle" filename="model/weapon/rifle/AWP_Rifle.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="RaabKM50" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="RaabKM50" filename="model/weapon/rifle/RaabKM50.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sniperszz2" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="sniperszz2" filename="model/weapon/rifle/sniperszz2.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Sniperz77" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="Sniperz77" filename="model/weapon/rifle/Sniperz77.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Ironman" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="Ironman" filename="model/weapon/rifle/Ironman.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="liffysniper" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="liffysniper" filename="model/weapon/rifle/liffysniper.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="YoshiSprayer" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="YoshiSprayer" filename="model/weapon/rifle/YoshiSprayer.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rifle_ESRifle" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle_ESRifle" filename="model/weapon/rifle/rifle_ESRifle.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="Katana_Bope" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Katana_Bope" filename="model/weapon/katana/Katana_Bope.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="DonatorSword1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="DonatorSword1" filename="model/weapon/katana/DonatorSword1.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="blackshu" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blackshu" filename="model/weapon/katana/blackshu.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="blueshur" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blueshur" filename="model/weapon/katana/blueshur.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katanapin" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katanapin" filename="model/weapon/katana/katanapin.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pinkshu" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="pinkshu" filename="model/weapon/katana/pinkshu.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katanapink" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katanapink" filename="model/weapon/katana/katanapink.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katanared" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katanared" filename="model/weapon/katana/katanared.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shuraama" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="shuraama" filename="model/weapon/katana/Shura/Amarilla/shuraama.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shuraverde" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="shuraverde" filename="model/weapon/katana/Shura/verde/shuraverde.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Katana_Event" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Katana_Event" filename="model/weapon/katana/Katana_Event.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sparda" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="sparda" filename="model/weapon/katana/Sparda/sparda.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Picareta" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Picareta" filename="model/weapon/katana/Picareta/Picareta.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="finaverde" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="finaverde" filename="model/weapon/katana/finaverde/finaverde.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Lightsaber" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Lightsaber" filename="model/weapon/katana/Lightsabre/Lightsaber.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sharkteeth" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="sharkteeth" filename="model/weapon/katana/sharkteeth/sharkteeth.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="BlazeEdge" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="BlazeEdge" filename="model/weapon/katana/BlazeEdge/BlazeEdge.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Rukia_Katana" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Rukia_Katana" filename="model/weapon/katana/Rukia Katana/Rukia_Katana.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Zangetsu" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Zangetsu" filename="model/weapon/katana/Zangetsu/Zangetsu.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="wand" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="wand" filename="model/weapon/katana/wand/wand.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="angelslay" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="angelslay" filename="model/weapon/katana/Angelslayer/angelslay.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="BlackLuster" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="BlackLuster" filename="model/weapon/katana/BlackLuster/BlackLuster.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Blood Katana" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Blood Katana" filename="model/weapon/katana/Blood Katana/Blood Katana.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="ccane" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="ccane" filename="model/weapon/katana/ccane/ccane.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="cybsword" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="cybsword" filename="model/weapon/katana/cybsword/cybsword.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="deradil" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="deradil" filename="model/weapon/katana/deradil/deradil.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="elect" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="elect" filename="model/weapon/katana/elect/elect.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="FireAxe" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="FireAxe" filename="model/weapon/katana/FireAxe/FireAxe.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="gravity" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="gravity" filename="model/weapon/katana/gravity/gravity.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="MilleniumEMPIRE" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="MilleniumEMPIRE" filename="model/weapon/katana/MilleniumEMPIRE/MilleniumEMPIRE.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="mysticedge" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="mysticedge" filename="model/weapon/katana/mysticedge/mysticedge.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="queen" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="queen" filename="model/weapon/katana/queen/queen.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="redux" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="redux" filename="model/weapon/katana/redux/redux.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rz3" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="rz3" filename="model/weapon/katana/rz3/rz3.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="skate" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="skate" filename="model/weapon/katana/skate/skate.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="soulcalibur" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="soulcalibur" filename="model/weapon/katana/soulcalibur/soulcalibur.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="wakizashi" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="wakizashi" filename="model/weapon/katana/wakizashi/wakizashi.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katana500" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana500" filename="model/weapon/katana/katana500.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katanadon" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katanadon" filename="model/weapon/katana/KatanaD/katanadon.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="boxinglove" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="boxinglove" filename="model/weapon/katana/boxinglove.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="eventskate" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="eventskate" filename="model/weapon/katana/eventskate.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Hero's Eoge" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Hero's Eoge" filename="model/weapon/katana/Hero's Eoge.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="No1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="No1" filename="model/weapon/katana/No1.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Thepikachu" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="Thepikachu" filename="model/weapon/katana/Thepikachu.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katana_eSkatana" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_eSkatana" filename="model/weapon/katana/katana_eSkatana.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katana_umbrella" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katana_umbrella" filename="model/weapon/katana/katana_umbrella.elu" />
+	</AddWeaponElu>
+
+	<!-- shotgun -->
+
+	<AddWeaponElu name="shotgun01" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun01" filename="model/weapon/shotgun/shotgun01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun02" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun02" filename="model/weapon/shotgun/shotgun02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun03" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun03" filename="model/weapon/shotgun/shotgun03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun04" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun04" filename="model/weapon/shotgun/shotgun04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun05" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun05" filename="model/weapon/shotgun/shotgun05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun06" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun06" filename="model/weapon/shotgun/shotgun06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun07" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun07" filename="model/weapon/shotgun/shotgun07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun08" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun08" filename="model/weapon/shotgun/shotgun08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun09" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun09" filename="model/weapon/shotgun/shotgun09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun10" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun10" filename="model/weapon/shotgun/shotgun10.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun10_1" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun10_1" filename="model/weapon/shotgun/shotgun10_1.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun01x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun01x2" filename="model/weapon/shotgun/shotgun01.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun02x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun02x2" filename="model/weapon/shotgun/shotgun02.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun03x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun03x2" filename="model/weapon/shotgun/shotgun03.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun04x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun04x2" filename="model/weapon/shotgun/shotgun04.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun05x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun05x2" filename="model/weapon/shotgun/shotgun05.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun06x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun06x2" filename="model/weapon/shotgun/shotgun06.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun07x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun07x2" filename="model/weapon/shotgun/shotgun07.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun08x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun08x2" filename="model/weapon/shotgun/shotgun08.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun09x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun09x2" filename="model/weapon/shotgun/shotgun09.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun10x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun10x2" filename="model/weapon/shotgun/shotgun10.elu" /> 
+	</AddWeaponElu> 
+	<AddWeaponElu name="shotgun10_1x2" weapon_motion_type = "11" weapon_type = "15" > 
+		<AddBaseModel name="shotgun10_1x2" filename="model/weapon/shotgun/shotgun10_1.elu" /> 
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun_shattered" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_shattered" filename="model/weapon/shotgun/shotgun_shattered.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgun_event" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_event" filename="model/weapon/shotgun/shotgun_event.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgun_dn" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_dn" filename="model/weapon/shotgun/shotgundn.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun11" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun11" filename="model/weapon/shotgun/shotgun11.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun93" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun93" filename="model/weapon/shotgun/shotgun93.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun06_silver" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun06_silver" filename="model/weapon/shotgun/shotgun06_silver.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun09_gold" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun09_gold" filename="model/weapon/shotgun/shotgun09_gold.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun09_goldx2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="shotgun09_goldx2" filename="model/weapon/shotgun/shotgun09_gold.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun06_silverx2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="shotgun06_silverx2" filename="model/weapon/shotgun/shotgun06_silver.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="shotgun_long" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_long" filename="model/weapon/shotgun/shotgun_long.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="shotgun_long_red" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_long_red" filename="model/weapon/shotgun/shotgun_long_red.elu" />
+	</AddWeaponElu>
+    <!-- shotgun Novas v9-->
+    <AddWeaponElu name="Weatherby" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Weatherby" filename="model/weapon/shotgun/Weatherby.elu" />
+	</AddWeaponElu>
+    <AddWeaponElu name="shotty2" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotty2" filename="model/weapon/shotgun/shotty2.elu" />
+	</AddWeaponElu> 
+	<AddWeaponElu name="hgz" weapon_motion_type = "4" weapon_type = "4" > 
+		<AddBaseModel name="hgz" filename="model/weapon/shotgun/Arma GM/hgz.elu" />
+	</AddWeaponElu> 
+		<AddWeaponElu name="shotgunhomen" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunhomen" filename="model/weapon/shotgun/homen/shotgundn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgunfire" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunfire" filename="model/weapon/shotgun/fire/shotgunfire.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgunred" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunred" filename="model/weapon/shotgun/red/shotgundn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgunblue" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunblue" filename="model/weapon/shotgun/blue/shotgundn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgunpink" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunpink" filename="model/weapon/shotgun/pink/shotgundn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgunyellow" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunyellow" filename="model/weapon/shotgun/yellow/shotgundn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgungreen" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgungreen" filename="model/weapon/shotgun/green/shotgundn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="shotgungm" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgungm" filename="model/weapon/shotgun/gm/shotgunli.elu" />
+        </AddWeaponElu>
+        <AddWeaponElu name="Tank5d" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Tank5d" filename="model/weapon/shotgun/Tank5d.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="tank" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="tank" filename="model/weapon/rocketlauncher/tank.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shottheroxgz" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shottheroxgz" filename="model/weapon/shotgun/shottheroxgz.elu" />
+	</AddWeaponElu>       
+        <AddWeaponElu name="shotgunND" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunND" filename="model/weapon/shotgun/ShotgunHell/shotgunND.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunvi" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunvi" filename="model/weapon/shotgun/ShotgunPartyRock/shotgunvi.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="troll" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="troll" filename="model/weapon/shotgun/trollgun/troll.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunSKYPE" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunSKYPE" filename="model/weapon/shotgun/shotgunSKYPE.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgun11team" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun11team" filename="model/weapon/shotgun/shotgun11team.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunDN" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunDN" filename="model/weapon/shotgun/ShotgunHell1/shotgunDN.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="redshotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="redshotgun" filename="model/weapon/shotgun/ShotgunHell2/redshotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pinkshotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="pinkshotgun" filename="model/weapon/shotgun/ShotgunHell3/pinkshotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="blueshotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="blueshotgun" filename="model/weapon/shotgun/ShotgunHell4/blueshotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunTA" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunTA" filename="model/weapon/shotgun/ShotgunHell5/shotgunTA.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="polkashotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="polkashotgun" filename="model/weapon/shotgun/ShotgunHell6/polkashotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunpolka" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunpolka" filename="model/weapon/shotgun/shotgunpolka.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Blue" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Blue" filename="model/weapon/shotgun/Blue.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Red" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Red" filename="model/weapon/shotgun/Red.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="pink" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="pink" filename="model/weapon/shotgun/pink.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Green" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Green" filename="model/weapon/shotgun/Green Donate/Green.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunsplat" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunsplat" filename="model/weapon/shotgun/shotgunsplat.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunDC" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunDC" filename="model/weapon/shotgun/shotgunDC.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Digimonbr" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Digimonbr" filename="model/weapon/shotgun/Digimonbr.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="purpleshotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="purpleshotgun" filename="model/weapon/shotgun/Purple/purpleshotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotguncolores" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotguncolores" filename="model/weapon/shotgun/shotguncolores/shotguncolores.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Donation Shotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Donation Shotgun" filename="model/weapon/shotgun/Donation Shotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="gunshot33" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="gunshot33" filename="model/weapon/shotgun/gunshot33.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="gunzsgkgz" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="gunzsgkgz" filename="model/weapon/shotgun/gunzsgkgz.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="gunzshotg" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="gunzshotg" filename="model/weapon/shotgun/gunzshotg.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgzzzz" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgzzzz" filename="model/weapon/shotgun/shotgzzzz.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="kngshot33" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="kngshot33" filename="model/weapon/shotgun/kngshot33.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="kngshot33" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="kngshot33" filename="model/weapon/shotgun/kngshot33.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Blunderbuss" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Blunderbuss" filename="model/weapon/shotgun/Blunderbuss.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="GigantBBK" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="GigantBBK" filename="model/weapon/shotgun/GigantBBk/GigantBBK.elu" />
+	</AddWeaponElu> 
+		<AddWeaponElu name="Ghost1" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost1" filename="model/weapon/shotgun/personalizados/azul/Ghost1.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Ghost2" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost2" filename="model/weapon/shotgun/personalizados/celeste/Ghost2.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Ghost3" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost3" filename="model/weapon/shotgun/personalizados/galaxia/Ghost3.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Ghost4" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost4" filename="model/weapon/shotgun/personalizados/hig/Ghost4.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Ghost5" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost5" filename="model/weapon/shotgun/personalizados/metalceleste/Ghost5.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Ghost6" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost6" filename="model/weapon/shotgun/personalizados/nebulosa/Ghost6.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Ghost7" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost7" filename="model/weapon/shotgun/personalizados/pectro/Ghost7.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="cross" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="cross" filename="model/weapon/shotgun/CrossBow/cross.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="Dwarfs Shotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Dwarfs Shotgun" filename="model/weapon/shotgun/Dwarf sg/Dwarfs Shotgun.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="Shot2" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Shot2" filename="model/weapon/shotgun/High Octane sg/Shot2.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Finalizer" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Finalizer" filename="model/weapon/shotgun/Finalizer/Finalizer.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="destroyer" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="destroyer" filename="model/weapon/shotgun/Destroyer/destroyer.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="GShotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="GShotgun" filename="model/weapon/shotgun/Gnasher/GShotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="ReachSG" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="ReachSG" filename="model/weapon/shotgun/Halo Reach SG/ReachSG.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Mossberg" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Mossberg" filename="model/weapon/shotgun/Mossberg/Mossberg.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Peru" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Peru" filename="model/weapon/shotgun/ShotGun Peru/Peru.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="GoldGhnashaShotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="GoldGhnashaShotgun" filename="model/weapon/shotgun/GoldGhnashaShotgun/GoldGhnashaShotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="KittySG" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="KittySG" filename="model/weapon/shotgun/KittySG/KittySG.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Naut_Shotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Naut_Shotgun" filename="model/weapon/shotgun/Naut_Shotgun/Naut_Shotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="PatrioticShotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="PatrioticShotgun" filename="model/weapon/shotgun/PatrioticShotgun/PatrioticShotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="SPAS-12" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="SPAS-12" filename="model/weapon/shotgun/SPAS-12/SPAS-12.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="battle_tank" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="battle_tank" filename="model/weapon/shotgun/battle Tank/battle_tank.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Capita" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Capita" filename="model/weapon/shotgun/Capita/Capita.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="crisis" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="crisis" filename="model/weapon/shotgun/crisis/crisis.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Halo3Shotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Halo3Shotgun" filename="model/weapon/shotgun/Halo3Shotgun/Halo3Shotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="nanoex" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="nanoex" filename="model/weapon/shotgun/Crypto/nanoex.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sho3" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="sho3" filename="model/weapon/shotgun/sho3/sho3.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunpika" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunpika" filename="model/weapon/shotgun/shotgunpika/shotgunpika.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun_adventurer" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_adventurer" filename="model/weapon/shotgun/shotgun_adventurer.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun_a3" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_a3" filename="model/weapon/shotgun/shotgun_a3.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun_thor" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_thor" filename="model/weapon/shotgun/shotgun_thor.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun10x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="shotgun10x2" filename="model/weapon/pistol/shotgun10.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="lightblue" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="lightblue" filename="model/weapon/shotgun/Tienda GG/lightblue.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="lightcyan" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="lightcyan" filename="model/weapon/shotgun/Tienda GG/lightcyan.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="lightorange" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="lightorange" filename="model/weapon/shotgun/Tienda GG/lightorange.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="lightpink" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="lightpink" filename="model/weapon/shotgun/Tienda GG/lightpink.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="lightrainbow" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="lightrainbow" filename="model/weapon/shotgun/Tienda GG/lightrainbow.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="HydraSG" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="HydraSG" filename="model/weapon/shotgun/Tienda GG/HydraSG.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunhi" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunhi" filename="model/weapon/shotgun/Tienda GG/shotgunhi.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="bkgold" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="bkgold" filename="model/weapon/shotgun/Tienda GG/bkgold.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunblack" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunblack" filename="model/weapon/shotgun/Black Donate/shotgunblack.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunDonat" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunDonat" filename="model/weapon/shotgun/DonateR/shotgunDonat.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="browning" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="browning" filename="model/weapon/shotgun/browning.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="CombatShotty" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="CombatShotty" filename="model/weapon/shotgun/CombatShotty.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="hyperblaster" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="hyperblaster" filename="model/weapon/shotgun/hyperblaster.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Rapshotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Rapshotgun" filename="model/weapon/shotgun/Rapshotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Santa_Shotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Santa_Shotgun" filename="model/weapon/shotgun/Santa_Shotgun.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunhh" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunhh" filename="model/weapon/shotgun/shotgunhh.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgunbem10" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgunbem10" filename="model/weapon/shotgun/Bem10/shotgunbem10.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgun_hydra" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_hydra" filename="model/weapon/shotgun/shotgun_hydra.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotgun_eSShotgun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_eSShotgun" filename="model/weapon/shotgun/shotgun_eSShotgun.elu" />
+	</AddWeaponElu>
+
+	<!-- MachineGun -->
+	
+	<AddWeaponElu name="sp" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="sp" filename="model/weapon/shotgun/Bob Esponja/sp.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="machinegun01" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun01" filename="model/weapon/shotgun/machinegun01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="machinegun02" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun02" filename="model/weapon/shotgun/machinegun02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="machinegun03" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun03" filename="model/weapon/shotgun/machinegun03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="machinegun04" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun04" filename="model/weapon/shotgun/machinegun04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="machinegun05" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun05" filename="model/weapon/shotgun/machinegun05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="machinegun06" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun06" filename="model/weapon/shotgun/machinegun06.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="machinegun_Incinerator" weapon_motion_type = "4" weapon_type = "5" >		<!-- ?????? 508002 -->
+		<AddBaseModel name="machinegun_Incinerator" filename="model/weapon/shotgun/machinegun_Incinerator.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="machinegun_irismg" weapon_motion_type = "4" weapon_type = "5" >
+		<AddBaseModel name="machinegun_irismg" filename="model/weapon/shotgun/machinegun_irismg.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun_stormbringer" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotgun_stormbringer" filename="model/weapon/shotgun/shotgun_stormbringer.elu" />
+        </AddWeaponElu>
+        <AddWeaponElu name="machinegun_eSMachinegun" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="machinegun_eSMachinegun" filename="model/weapon/shotgun/machinegun_eSMachinegun.elu" />
+        </AddWeaponElu>
+
+	<!-- rocket launcher -->
+        
+        <AddWeaponElu name="rl_optilauncher" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_optilauncher" filename="model/weapon/rocketlauncher/rl_optilauncher.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="rl_a9" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_a9" filename="model/weapon/rocketlauncher/rl_adamlauncher.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="rl_palmpou" weapon_motion_type = "9" weapon_type = "13" > 		
+	        <AddBaseModel name="rl_palmpou" filename="model/weapon/rocketlauncher/rl_palmpou.elu" /> 	
+	</AddWeaponElu>	
+	<AddWeaponElu name="rocketlauncher" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher" filename="model/weapon/rocketlauncher/rl01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher02" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher02" filename="model/weapon/rocketlauncher/rl02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher03" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher03" filename="model/weapon/rocketlauncher/rl03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher04" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher04" filename="model/weapon/rocketlauncher/rl04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher05" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher05" filename="model/weapon/rocketlauncher/rl05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher06" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher06" filename="model/weapon/rocketlauncher/rl06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher07" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocketlauncher07" filename="model/weapon/rocketlauncher/rl07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocket" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rocket" filename="model/weapon/rocketlauncher/rocket.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rl_goblin" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_goblin" filename="model/weapon/rocketlauncher/rl_goblin.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rl_event" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_event" filename="model/weapon/rocketlauncher/rlevent.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rl_dn" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_dn" filename="model/weapon/rocketlauncher/rldn.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rlpalmpou" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="eq_wd_rocketlauncher_palmpou" filename="model/weapon/rocketlauncher/rl_palmpou.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rlgoldgoblin" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rlgoldgoblin" filename="model/weapon/rocketlauncher/rlgoldgoblin.elu" />
+	</AddWeaponElu>
+                <AddWeaponElu name="rl_goblin_gold" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_goblin_gold" filename="model/weapon/rocketlauncher/rl_goblin_gold.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rl_ck1" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_ck1" filename="model/weapon/rocketlauncher/rl_ck1.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="rl_shark" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_shark" filename="model/weapon/rocketlauncher/rl_shark.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="Firework01" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="Firework01" filename="model/weapon/rocketlauncher/Firework01.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="3dmrocket" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="3dmrocket" filename="model/weapon/rocketlauncher/3dmrocket.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="cannon" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="cannon" filename="model/weapon/rocketlauncher/cannon.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="MocroMissile" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="MocroMissile" filename="model/weapon/rocketlauncher/MocroMissile.elu" />
+        </AddWeaponElu>
+		<AddWeaponElu name="bazooka" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="bazooka" filename="model/weapon/rocketlauncher/Woman_bazooka/bazooka.elu" />
+        </AddWeaponElu>
+        <AddWeaponElu name="banrocket" weapon_motion_type = "9" weapon_type = "13" > 
+		<AddBaseModel name="banrocket" filename="model/weapon/rocketlauncher/Rocket GM/banrocket.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rl_doomslinger" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_doomslinger" filename="model/weapon/rocketlauncher/Doomslinger/rl_doomslinger.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="LichRocketLauncher" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="LichRocketLauncher" filename="model/weapon/rocketlauncher/Lich/LichRocketLauncher.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="cannon1" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="cannon1" filename="model/weapon/rocketlauncher/cannon/cannon1.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="SamusCannon" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="SamusCannon" filename="model/weapon/rocketlauncher/SamusCannon/SamusCannon.elu" />
+	</AddWeaponElu>   
+        <AddWeaponElu name="DonateRocketLauncher" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="DonateRocketLauncher" filename="model/weapon/rocketlauncher/DonateLauncher/DonateRocketLauncher.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rldn" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rldn" filename="model/weapon/rocketlauncher/DonateRocket/rldn.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="RedStar" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="RedStar" filename="model/weapon/rocketlauncher/RedStar.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rl_ESLauncher" weapon_motion_type = "9" weapon_type = "13" >
+		<AddBaseModel name="rl_ESLauncher" filename="model/weapon/rocketlauncher/rl_ESLauncher.elu" />
+	</AddWeaponElu>
+	<!-- dual rocket -->
+	
+	<AddWeaponElu name="rocketlauncherx2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rocketlauncherx2" filename="model/weapon/rocketlauncher/rl01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher02x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rocketlauncher02x2" filename="model/weapon/rocketlauncher/rl02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher03x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rocketlauncher03x2" filename="model/weapon/rocketlauncher/rl03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher04x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rocketlauncher04x2" filename="model/weapon/rocketlauncher/rl04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher05x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rocketlauncher05x2" filename="model/weapon/rocketlauncher/rl05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rocketlauncher06x2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rocketlauncher06x2" filename="model/weapon/rocketlauncher/rl06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="rl_goblinx2" weapon_motion_type = "11" weapon_type = "15" >
+		<AddBaseModel name="rl_goblinx2" filename="model/weapon/rocketlauncher/rl_goblin.elu" />
+	</AddWeaponElu>        
+		
+	<!-- item -->
+        <AddWeaponElu name="medickit_icecream" weapon_motion_type = "8" weapon_type = "12" > 		
+	<AddBaseModel name="medickit_icecream" filename="model/weapon/item/medickit_icecream.elu" /> 	
+	</AddWeaponElu>
+        <AddWeaponElu name="chocobar" weapon_motion_type = "8" weapon_type = "12" >
+		<AddBaseModel name="chocobar" filename="model/weapon/item/medickit_choco.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="medikit" weapon_motion_type = "8" weapon_type = "11" >
+		<AddBaseModel name="medikit" filename="model/weapon/item/medikit.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="repairkit" weapon_motion_type = "8" weapon_type = "12" >
+		<AddBaseModel name="repairkit" filename="model/weapon/item/repairkit.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="bulletkit" weapon_motion_type = "8" weapon_type = "12" >
+		<AddBaseModel name="bulletkit" filename="model/weapon/item/magazine.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="samgak01" weapon_motion_type = "8" weapon_type = "12" >
+		<AddBaseModel name="samgak01" filename="model/weapon/item/medickit_samgak01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="candy" weapon_motion_type = "8" weapon_type = "12" >
+		<AddBaseModel name="candy" filename="model/weapon/item/medickit_candy.elu" />
+	</AddWeaponElu>
+   	<AddWorldItemElu name ="luckybag">
+    		<AddBaseModel name ="luckybag" filename="model/weapon/item/luckybag.elu"/>
+   	</AddWorldItemElu>
+	<AddWeaponElu name="medickit_rx" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="medickit_rx" filename="model/weapon/item/medickit_rx.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="repairkit_rx" weapon_motion_type="8" weapon_type="12">
+		<AddBaseModel name="repairkit_rx" filename="model/weapon/item/repairkit_rx.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="medickit_turkey" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="medickit_turkey" filename="model/weapon/item/medickit_turkey.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="Damagekit" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="Damagekit" filename="model/weapon/item/Med/Damagekit.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="ef_partal" weapon_motion_type="8" weapon_type="12">
+		<AddBaseModel name="ef_partal" filename="model/weapon/item/ef_partal.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="ef_pqrtal" weapon_motion_type="8" weapon_type="12">
+		<AddBaseModel name="ef_pqrtal" filename="model/weapon/item/ef_pqrtal.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="Picaomed" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="Picaomed" filename="model/weapon/item/Picaomed.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="RedMushroom" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="RedMushroom" filename="model/weapon/item/RedMushroom.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="GreenMushroom" weapon_motion_type="8" weapon_type="12">
+		<AddBaseModel name="GreenMushroom" filename="model/weapon/item/GreenMushroom.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="anoyng" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="anoyng" filename="model/weapon/item/meds/anoyng.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="FFrepair" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="FFrepair" filename="model/weapon/item/meds/FFrepair.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="GCMednew" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="GCMednew" filename="model/weapon/item/meds/GCMednew.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="IE9 Med" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="IE9 Med" filename="model/weapon/item/meds/IE9 Med.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Safari" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="Safari" filename="model/weapon/item/meds/Safari.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="bear241" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="bear241" filename="model/weapon/item/bear241.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="dgmeds-chor" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="dgmeds-chor" filename="model/weapon/item/dgmeds-chor.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="dgmeds-farm" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="dgmeds-farm" filename="model/weapon/item/dgmeds-farm.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="DOMosanta" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="DOMosanta" filename="model/weapon/item/DOMosanta.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="dongreen" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="dongreen" filename="model/weapon/item/dongreen.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="donred" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="donred" filename="model/weapon/item/donred.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="ef_green" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="ef_green" filename="model/weapon/item/ef_green.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="ef_red" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="ef_red" filename="model/weapon/item/ef_red.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="FlowerLandmine" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="FlowerLandmine" filename="model/weapon/item/FlowerLandmine.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Giantdomo" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="Giantdomo" filename="model/weapon/item/Giantdomo.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="jackmed" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="jackmed" filename="model/weapon/item/jackmed.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="SpongebobMed" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="SpongebobMed" filename="model/weapon/item/SpongebobMed.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="medickit_lg" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="medickit_lg" filename="model/weapon/item/medickit_lg.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="repairkit_lg" weapon_motion_type="8" weapon_type="11">
+		<AddBaseModel name="repairkit_lg" filename="model/weapon/item/repairkit_lg.elu" />
+	</AddWeaponElu>
+	<!-- sword -->
+        <AddWeaponElu name="BlackAxe" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="BlackAxe" filename="model/weapon/sword/Katana BlackAxe/BlackAxe.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katanadragon" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="katanadragon" filename="model/weapon/sword/Katana Dragon/katanadragon.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="meme" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="meme" filename="model/weapon/sword/Katana Meme/meme.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="katana_palmpou" weapon_motion_type = "1" weapon_type = "1" > 		
+	       <AddBaseModel name="katana_palmpou" filename="model/weapon/katana/katana_palmpou.elu" /> 	
+	</AddWeaponElu>
+	<AddWeaponElu name="sword01" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword01" filename="model/weapon/sword/sword01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword01x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword01x2" filename="model/weapon/sword/sword01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword02" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword02" filename="model/weapon/sword/sword02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword02x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword02x2" filename="model/weapon/sword/sword02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword03" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword03" filename="model/weapon/sword/sword03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword03x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword03x2" filename="model/weapon/sword/sword03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword04" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword04" filename="model/weapon/sword/sword04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword04x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword04x2" filename="model/weapon/sword/sword04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword05" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword05" filename="model/weapon/sword/sword05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword05x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword05x2" filename="model/weapon/sword/sword05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword_wood" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword_wood" filename="model/weapon/sword/sword_wood.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword_woodx2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword_woodx2" filename="model/weapon/sword/sword_wood.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword_event" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword_event" filename="model/weapon/sword/sword_event.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sword_eventx2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword_eventx2" filename="model/weapon/sword/sword_event.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword20" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword20" filename="model/weapon/sword/sword20.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword20x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword20x2" filename="model/weapon/sword/sword20.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="sword21" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword21" filename="model/weapon/sword/sword21.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword21x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword21x2" filename="model/weapon/sword/sword21.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword22" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="sword22" filename="model/weapon/sword/sword22.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword22x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="sword22x2" filename="model/weapon/sword/sword22.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="sword30" weapon_motion_type = "12" weapon_type = 	"16" >
+	        <AddBaseModel name="sword30" filename="model/weapon/sword/sword30.elu" />
+        </AddWeaponElu>
+        <AddWeaponElu name="poopkingoption5" weapon_motion_type = "12" weapon_type = "16" >
+		<AddBaseModel name="poopkingoption5" filename="model/weapon/sword/poopkingoption5.elu" />
+	</AddWeaponElu>	
+
+	<!-- blade -->
+
+	<AddWeaponElu name="blade01" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade01" filename="model/weapon/blade/blade01.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="blade01x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade01" filename="model/weapon/blade/blade01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade02" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade02" filename="model/weapon/blade/blade02.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="blade02x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade02" filename="model/weapon/blade/blade02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade03" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade03" filename="model/weapon/blade/blade03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade03x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade03" filename="model/weapon/blade/blade03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade04" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade04" filename="model/weapon/blade/blade04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade04x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade04" filename="model/weapon/blade/blade04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade05" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade05" filename="model/weapon/blade/blade05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade06" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade06" filename="model/weapon/blade/blade06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade07" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade07" filename="model/weapon/blade/blade07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade07x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade07" filename="model/weapon/blade/blade07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade08" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade08" filename="model/weapon/blade/blade08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade08x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade08" filename="model/weapon/blade/blade08.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="blade09" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade09" filename="model/weapon/blade/blade09.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="blade09x2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade09" filename="model/weapon/blade/blade09.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade_wood" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_wood" filename="model/weapon/blade/blade_wood.elu" />
+	</AddWeaponElu>
+		<AddWeaponElu name="blade_woodx2" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_wood" filename="model/weapon/blade/blade_wood.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade01x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade01" filename="model/weapon/blade/blade01.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade02x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade02" filename="model/weapon/blade/blade02.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade03x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade03" filename="model/weapon/blade/blade03.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade04x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade04" filename="model/weapon/blade/blade04.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade05x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade05" filename="model/weapon/blade/blade05.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade06x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade06" filename="model/weapon/blade/blade06.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade07x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade07" filename="model/weapon/blade/blade07.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade08x1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade08" filename="model/weapon/blade/blade08.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade_woodx1" weapon_motion_type = "1" weapon_type = "1" >
+		<AddBaseModel name="blade_wood" filename="model/weapon/blade/blade_wood.elu" />
+	</AddWeaponElu>
+	        <AddWeaponElu name="eq_blade_wing" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="eq_blade_wing" filename="model/weapon/blade/blade_wing.elu" />
+	</AddWeaponElu>   
+	<AddWeaponElu name="blade_gdk" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_gdk" filename="model/weapon/blade/blade_gdk.elu" />
+	</AddWeaponElu>
+        	<AddWeaponElu name="blade_blackdragon" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_blackdragon" filename="model/weapon/blade/blade_blackdragon.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="blade_silverfang" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_silverfang" filename="model/weapon/blade/blade_silverfang.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="blade_2011_4lv" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_2011_4lv" filename="model/weapon/blade/blade_2011_4lv.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="blade_2011_16lv" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_2011_16lv" filename="model/weapon/blade/blade_2011_16lv.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="blade_2011_25lv" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_2011_25lv" filename="model/weapon/blade/blade_2011_25lv.elu" />
+	</AddWeaponElu>	
+	<AddWeaponElu name="blade_2011_29lv" weapon_motion_type = "13" weapon_type = "17" >
+		<AddBaseModel name="blade_2011_29lv" filename="model/weapon/blade/blade_2011_29lv.elu" />
+	</AddWeaponElu>	
+
+
+<!-- EuroGunZ Shotgun -->
+
+	<AddWeaponElu name="euroshot1" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="euroshot1" filename="model/weapon/shotgun/euroshot1.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="euroshot2" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="euroshot2" filename="model/weapon/shotgun/euroshot2.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun16" weapon_motion_type = "4" weapon_type = "4" >
+	<AddBaseModel name="shotgun16" filename="model/weapon/shotgun/shotgun16.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgun17" weapon_motion_type = "4" weapon_type = "4" >
+	<AddBaseModel name="shotgun17" filename="model/weapon/shotgun/shotgun17.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgunli" weapon_motion_type = "4" weapon_type = "4" >
+	<AddBaseModel name="shotgunli" filename="model/weapon/shotgun/shotgunli.elu" />
+	</AddWeaponElu>
+	<AddWeaponElu name="shotgunvi" weapon_motion_type = "4" weapon_type = "4" >
+	<AddBaseModel name="shotgunvi" filename="model/weapon/shotgun/shotgunvi.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotazul" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotazul" filename="model/weapon/shotgun/azul/shotazul.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotamarilla" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotamarilla" filename="model/weapon/shotgun/amarilla/shotamarilla.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotceleste" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotceleste" filename="model/weapon/shotgun/celeste/shotceleste.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotroja" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotroja" filename="model/weapon/shotgun/roja/shotroja.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotrosada" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotrosada" filename="model/weapon/shotgun/rosada/shotrosada.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotmorada" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotmorada" filename="model/weapon/shotgun/morada/shotmorada.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotBN" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotBN" filename="model/weapon/shotgun/BlanYNeg/shotBN.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="shotnaranja" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="shotnaranja" filename="model/weapon/shotgun/Naranja/shotnaranja.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Ghost8" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost8" filename="model/weapon/shotgun/Shot Ben10/Ghost8.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Ghost9" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost9" filename="model/weapon/shotgun/Shot Nike/Ghost9.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="Ghost10" weapon_motion_type = "4" weapon_type = "4" >
+		<AddBaseModel name="Ghost10" filename="model/weapon/shotgun/Shot YellowOne/Ghost10.elu" />
+	</AddWeaponElu>       
+     
+    <!-- Snipers -->
+        <AddWeaponElu name="sniper1" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="sniper1" filename="model/weapon/snipers/sniper1.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sniper2" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="sniper2" filename="model/weapon/snipers/sniper2.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="sniper4" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="sniper4" filename="model/weapon/snipers/sniper4.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="AK-47_g" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="AK-47_g" filename="model/weapon/snipers/AK-47/AK-47_g.elu" />
+	</AddWeaponElu>    
+        <AddWeaponElu name="Su30 MKI Item" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="Su30 MKI Item" filename="model/weapon/snipers/Su-30 MKI/Su30 MKI Item.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="rifle_robot" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="rifle_robot" filename="model/weapon/snipers/rifle_robot/rifle_robot.elu" />
+	</AddWeaponElu>
+        <AddWeaponElu name="EGjet" weapon_motion_type = "5" weapon_type = "6" >
+		<AddBaseModel name="EGjet" filename="model/weapon/snipers/FighterJet/EGjet.elu" />
+	</AddWeaponElu>
+</xml>
